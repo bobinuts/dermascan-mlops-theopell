@@ -1,0 +1,45 @@
+# Secrets et configuration locale
+.env
+*.env
+*.pem
+*.key
+secrets*
+local.settings.json
+
+# Donnees brutes et jeux prepares (licences Kaggle et ISIC : pas de redistribution)
+data/
+donnees/
+*.csv.gz
+*.zip
+*.npy
+*.parquet
+!manifestes/*.csv
+!gouvernance/*.csv
+
+# Artefacts de modele (plus de 50 Mo interdits dans l'historique)
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.ckpt
+*.safetensors
+
+# Suivi d'experiences : la base est locale, son export lisible est versionne
+suivi/
+mlruns/
+mlflow.db
+mlartifacts/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Systeme et editeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
